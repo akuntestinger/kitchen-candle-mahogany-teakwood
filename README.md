@@ -30,6 +30,11 @@ python3 main.py
 
 Without `MAKEFUN_OUTPUT_DIR`, the program writes to `/output/entry.txt`. Python 3 standard library only; no network access.
 
+## Notes for first-time makers
+
+Weigh the wax and fragrance oils on a kitchen scale; the 8% load is 16 g of fragrance for 200 g of soy wax.
+A thermometer helps hit the 72°C melt, 62°C fragrance and 57°C pour temperatures; cure the finished candle 7 days before the first burn.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
